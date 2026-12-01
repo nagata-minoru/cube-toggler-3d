@@ -31,6 +31,7 @@
     "vue-eslint-parser": "^10"
   },
   "resolutions": {
+    "glob": "^14.0.6",
     "minimatch": "^11.0.7"
   },
   "type": "module",
